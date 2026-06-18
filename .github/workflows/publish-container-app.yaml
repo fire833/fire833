@@ -67,7 +67,7 @@ jobs:
     needs: publish-app
     steps:
     - name: Clone repo
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
     - name: Get ktcicd binary
       run: wget -O /usr/local/bin/ktcicd ${{ secrets.KTCICD_URL }} && chmod +x /usr/local/bin/ktcicd
     - name: Open KTIAC PR
