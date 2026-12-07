@@ -78,7 +78,7 @@ apps:
       type: container
       groups:
         - git
-      version: 0.2.2
+      version: 0.3.0
       skip: false
       dockerfile-context: ""
       dockerfile-path: dockerfiles/soft-serve/Dockerfile
