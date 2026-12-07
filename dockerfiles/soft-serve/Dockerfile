@@ -21,7 +21,7 @@ FROM docker.io/golang:1.27.4-bookworm AS builder
 RUN apt-get update -y && apt-get install -y wget
 RUN wget -O /usr/local/bin/dumb-init https://github.com/Yelp/dumb-init/releases/download/v1.2.5/dumb-init_1.2.5_x86_64
 RUN chmod +x /usr/local/bin/dumb-init
-RUN CGO_ENABLED=0 go install github.com/fire833/soft-serve/cmd/soft@71dad291af7c5189b7ebdd95dba70cbe7fb68f52
+RUN CGO_ENABLED=0 go install github.com/fire833/soft-serve/cmd/soft@817d7bdf44e8b58d4bd955a3cace48ecdc78f870
 
 FROM docker.io/alpine:latest
 
